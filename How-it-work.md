@@ -1,1 +1,1 @@
-![](https://github.com/Simon250388/billing_volume_calculator/blob/master/Untitled%20Diagram.drawio.png)
+![](https://github.com/Simon250388/billing_volume_calculator/blob/master/HowItWork.png)
